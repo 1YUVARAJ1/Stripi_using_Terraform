@@ -30,7 +30,7 @@ resource "tls_private_key" "ssh_key" {
 }
 
 resource "aws_key_pair" "this" {
-  key_name   = "strapi-key"
+  key_name   = "strapi-key-v2"
   public_key = tls_private_key.ssh_key.public_key_openssh
 }
 
